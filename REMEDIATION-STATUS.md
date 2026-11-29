@@ -1,3 +1,9 @@
+## Owner-confirmed completion scope — 29 November 2026
+
+The following are **not** Reading Room completion gates: copyright/ownership investigation; real-device screen-reader validation; TradingView compilation/backtesting. Do not report these as blockers or ask the owner to complete them. Preserve original uploads. In-scope work remains page layout and responsive review, browser interactions, theme/font/text scaling, keyboard focus and reduced-motion behavior, accessible labels/iframe titles, generated-site integrity, and source-content accuracy/count/layout/editorial corrections. Automated checks do not replace those in-scope reviews.
+
+---
+
 ## Latest verified checkpoint — 28 November 2026, 05:00 IST (Asia/Kolkata)
 
 - PR [#28](https://github.com/piyushimself/files/pull/28) remains open and unmerged on `remediation/stop-public-source-review-artifacts-2026-11-26`. Exact current code head at this checkpoint: [`9bf7fd466671cf6d9319570f89ec13fda5d00470`](https://github.com/piyushimself/files/commit/9bf7fd466671cf6d9319570f89ec13fda5d00470), 43 commits ahead of `main` and zero behind. Main remains `d146196bf3490ca4fff0a982dcd2ec6c669e0c0e`.
