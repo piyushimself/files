@@ -1,3 +1,9 @@
+## Owner-confirmed completion scope — 29 November 2026
+
+The following are **not** Reading Room completion gates: copyright/ownership investigation; real-device screen-reader validation; TradingView compilation/backtesting. Do not report these as blockers or ask the owner to complete them. Preserve original uploads. In-scope work remains page layout and responsive review, browser interactions, theme/font/text scaling, keyboard focus and reduced-motion behavior, accessible labels/iframe titles, generated-site integrity, and source-content accuracy/count/layout/editorial corrections. Automated checks do not replace those in-scope reviews.
+
+---
+
 ## Handoff checkpoint — 28 November 2026, 05:00 IST
 
 - Current PR code head: `9bf7fd466671cf6d9319570f89ec13fda5d00470` (43 commits ahead, zero behind main).
