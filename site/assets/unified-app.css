@@ -808,3 +808,32 @@ body:has(.arc-title) .arc-count{opacity:.72!important}
   color:var(--rr-ink)!important;
   border-color:var(--rr-line)!important;
 }
+
+
+/* Cinematic Canon: complete the dark theme for legacy hard-coded white
+   results surfaces and pastel tags. Keep rating pills readable while avoiding
+   bright light-mode bands inside the dark Reading Room shell. */
+:root[data-theme=dark] body:has(.hero-title) .results-bar{
+  background:var(--rr-surface)!important;
+  color:var(--rr-muted)!important;
+  border-color:var(--rr-line)!important;
+}
+:root[data-theme=dark] body:has(.hero-title) .grid{
+  border-color:var(--rr-line)!important;
+}
+:root[data-theme=dark] body:has(.hero-title) .card{
+  background:var(--rr-surface)!important;
+  border-color:var(--rr-line)!important;
+  color:var(--rr-ink)!important;
+}
+:root[data-theme=dark] body:has(.hero-title) .card :is(.card-year,.card-dir){
+  color:var(--rr-muted)!important;
+}
+:root[data-theme=dark] body:has(.hero-title) .tag{
+  background:var(--rr-raised)!important;
+  color:var(--rr-muted)!important;
+  border-color:var(--rr-line)!important;
+}
+:root[data-theme=dark] body:has(.hero-title) .tag-country{
+  color:var(--rr-accent)!important;
+}
