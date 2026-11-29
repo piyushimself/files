@@ -1,8 +1,14 @@
+## Owner-confirmed completion scope — 29 November 2026
+
+The following are **not** Reading Room completion gates: copyright/ownership investigation; real-device screen-reader validation; TradingView compilation/backtesting. Do not report these as blockers or ask the owner to complete them. Preserve original uploads. In-scope work remains page layout and responsive review, browser interactions, theme/font/text scaling, keyboard focus and reduced-motion behavior, accessible labels/iframe titles, generated-site integrity, and source-content accuracy/count/layout/editorial corrections. Automated checks do not replace those in-scope reviews.
+
+---
+
 ## Latest automated regression checkpoint — 28 November 2026, 05:00 IST
 
 Exact code head `9bf7fd466671cf6d9319570f89ec13fda5d00470` passed PR workflow #379 (run 46074115194). Browser QA artifact 15234098830 reports 34 desktop pages, 68 mobile checks, 32 dark-desktop pages, 32 dark-mobile pages, 220 Manga & Comics Archive dark-sidebar contrast samples, zero automated issues and zero preliminary accessibility warnings. The 4.5:1 small-text contrast assertion produced no failing samples. Pages preview 15234069037 contains 68 HTML files and no PDF, DOCX, Pine source or internal review inventory.
 
-This closes the targeted automated contrast check for the tested selectors and the PR-preview automated desktop/mobile smoke checks only. It does **not** close any of the 11 manual acceptance items below. Keyboard-only operation, real screen-reader behavior, reduced-motion review, complete page-by-page interaction acceptance, full source/OCR reconciliation and production desktop/mobile regression remain open. The deploy job was skipped because the run was triggered by a pull request.
+This closes the targeted automated contrast check for the tested selectors and the PR-preview automated desktop/mobile smoke checks only. It does **not** close any of the 11 manual acceptance items below. Keyboard focus and reduced-motion review, complete page-by-page interaction acceptance, full source/OCR reconciliation and production desktop/mobile regression remain open. Real-device screen-reader validation is outside the agreed scope. The deploy job was skipped because the run was triggered by a pull request.
 
 Main is still `d146196bf3490ca4fff0a982dcd2ec6c669e0c0e`; production workflow #356 remains the last verified Pages deployment. Do not mark production acceptance complete until a post-merge main deployment is inspected and the deployed SHA is verified.
 
@@ -41,7 +47,7 @@ Main is still `d146196bf3490ca4fff0a982dcd2ec6c669e0c0e`; production workflow #3
 ### Current completion gates
 
 1. Obtain owner deletion of artifacts 15105410621 and 15104820560, or verify direct download failure after their 10 December expiries.
-2. Complete or individually evidence-disposition all 11 manual acceptance items, including measured contrast, dark-mobile evidence, keyboard/screen-reader/reduced-motion checks and exhaustive page review.
+2. Complete or individually evidence-disposition all 11 manual acceptance items, including measured contrast, dark-mobile evidence, keyboard-focus/reduced-motion checks and exhaustive page review.
 3. Correct or individually document evidence/permission blocks for every remaining editorial finding.
 4. Resolve the publication-permission decision for the 49 original source artifacts without implying that public repository copies are private.
 5. Obtain independent PR review; do not merge solely because CI passes.
@@ -70,7 +76,7 @@ Main is still `d146196bf3490ca4fff0a982dcd2ec6c669e0c0e`; production workflow #3
 ### Current completion gates
 
 1. Obtain owner deletion of artifacts 15105410621 and 15104820560, or verify direct download failure after their 10 December expiries.
-2. Complete or individually evidence-disposition all 11 manual acceptance items, including measured contrast, dark-mobile evidence, keyboard/screen-reader/reduced-motion checks and exhaustive page review.
+2. Complete or individually evidence-disposition all 11 manual acceptance items, including measured contrast, dark-mobile evidence, keyboard-focus/reduced-motion checks and exhaustive page review.
 3. Correct or individually document evidence/permission blocks for every remaining editorial finding.
 4. Resolve the publication-permission decision for the 49 original source artifacts without implying that public repository copies are private.
 5. Obtain independent PR review; keep PR #28 open until acceptance is complete.
@@ -103,7 +109,7 @@ Main is still `d146196bf3490ca4fff0a982dcd2ec6c669e0c0e`; production workflow #3
 - Two older artifacts remain publicly downloadable: browser-QA artifact [15105410621] still contains `PUBLISHING-REVIEW.md` listing 50 withheld filenames/reasons and expires 10 December 2026 at 15:26:13 IST; corrected source-derived PDF preview [15104820560] remains downloadable and expires 10 December 2026 at 15:16:04 IST. The connected GitHub integration has no artifact-deletion action. Owner deletion or verified automatic expiry is still required.
 - All 11 manual acceptance items in `PAGE-AUDIT.md` remain unchecked. They cover complete desktop/mobile page review; interaction states; light/dark themes, fonts and scaling; sticky controls; measured contrast; keyboard, screen-reader and reduced-motion behavior; complete PDF/DOCX/OCR review; source-to-output completeness; links/images/console/sitemap; catalogue reconciliation; and missing-title/H1 fallback.
 - Editorial findings remain open: Asian Books scope/placeholders (25 placeholder markers and 40 “Not Asian” statements); Cinema 900 cover/body 300-versus-900 and 835-item comparison; Global Kids Books 317-versus-600+, roughly 55% overlap and uncited developmental claims; other catalogue-count conflicts; URL validation; bibliographies, quotations, attribution, author/edition metadata, age suitability and rating provenance.
-- All 49 original source artifacts remain excluded from Pages because publication-permission evidence is absent, but the public GitHub repository still exposes the originals. This is a documented rights/permission block, not evidence that the source copies are private. Preserve originals and do not change visibility or rewrite history without the owner's informed decision.
+- All 49 original source artifacts remain excluded from Pages because publication-permission evidence is absent, but the public GitHub repository still exposes the originals. This is a documented publication permission block, not evidence that the source copies are private. Preserve originals and do not change visibility or rewrite history without the owner's informed decision.
 - Pine static checks pass. TradingView compilation/backtesting and venue-specific calibration remain external dependencies and are not Reading Room website deployment gates.
 - **Status: IN PROGRESS — not a completion certificate.** Exact-head PR automation and new Pages/browser artifacts are validated, and two expired artifacts are no longer downloadable. The older publishing-review and corrected-PDF artifacts remain accessible; manual/editorial acceptance, PR review/merge and post-merge production verification remain outstanding.
 
@@ -326,7 +332,7 @@ The 43 PDFs, 3 DOCX files, 1 legacy TXT file and 2 Pine scripts (49 source artif
 - [ ] Test light mode, dark mode, System/Serif/Mono font selection and text scaling on each page.
 - [ ] Verify sticky controls do not hide page titles beneath the Reading Room header.
 - [ ] Check contrast for every card, badge, legend, metadata label and selected state.
-- [ ] Check keyboard focus, reduced motion, accessible labels and iframe titles.
+- [ ] Check keyboard focus, reduced motion, accessible labels and iframe titles. (Real-device screen-reader validation is out of scope.)
 - [ ] Inspect all PDF/DOCX pages (including image-only pages) and OCR output before any publication decision.
 - [ ] Confirm source-to-output text completeness for each converted document.
 - [ ] Check internal links, image paths, console errors and generated sitemap.
