@@ -1,3 +1,9 @@
+## Owner-confirmed completion scope — 29 November 2026
+
+The following are **not** Reading Room completion gates: copyright/ownership investigation; real-device screen-reader validation; TradingView compilation/backtesting. Do not report these as blockers or ask the owner to complete them. Preserve original uploads. In-scope work remains page layout and responsive review, browser interactions, theme/font/text scaling, keyboard focus and reduced-motion behavior, accessible labels/iframe titles, generated-site integrity, and source-content accuracy/count/layout/editorial corrections. Automated checks do not replace those in-scope reviews.
+
+---
+
 ## Latest content-review checkpoint — 28 November 2026, 05:00 IST
 
 No source-document editorial finding was closed by workflow #379. The run validates the site build and browser behavior, not the truth, rights, attribution or completeness of source-derived catalogue content.
