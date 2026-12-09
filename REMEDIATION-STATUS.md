@@ -1,3 +1,16 @@
+## Latest verified checkpoint — 9 December 2026 (Asia/Kolkata)
+
+- Rechecked repository activity: `main` remains at merge commit `17f7e1a80786b7f64b8ccddb5de6842bf4ceef2f`; no newer main commit was present at this check.
+- PR [#29](https://github.com/piyushimself/files/pull/29) remains open and documentation-only. Its exact-head workflow [#386 / run 47029225562](https://github.com/piyushimself/files/actions/runs/47029225562) completed successfully for `55783f5d46326c64fd43ce12f1c2b7601d689969`. This validates the PR documentation head; it does not deploy to Pages or complete manual/editorial acceptance.
+- Rechecked the two historical Actions artifacts due to expire on 10 December. GitHub still reports both as `expired=false`: browser-QA artifact `15105410621` (reported expiry 10 December 2026 15:26:13 IST) and corrected-PDF artifact `15104820560` (15:16:04 IST). Both were downloaded successfully on 9 December, confirming that expiry has not yet occurred. The browser-QA ZIP still contains the internal publishing-review inventory; the second ZIP still contains the corrected source-derived PDF. This is a time-bound artifact exposure check, not a copyright/ownership investigation. The connected GitHub interface exposes no artifact-delete action.
+- The historical artifact expiry must be rechecked after the reported expiry time on 10 December by checking both GitHub's `expired` flag and whether direct artifact download fails. Until then, do not describe the exposure as closed.
+- The 11 manual page-acceptance items remain open. No new manual page-by-page acceptance or source-content correction was completed in this checkpoint. Existing content findings remain open: Asian Books scope/placeholders; Cinema 900's 300/900/835 discrepancy; Global Kids Books' 317-versus-600+ claim, overlap and uncited developmental claims; plus record-level catalogue, URL, bibliography, quotation, attribution, metadata, age-suitability and rating-provenance checks.
+- Preserve original uploads. Copyright/ownership investigation, real-device screen-reader validation and TradingView compilation/backtesting remain outside the owner-confirmed completion gates.
+
+**Status: IN PROGRESS.** The latest documentation PR has passing exact-head CI. Production deployment remains verified for the 30 November main commit. Historical artifacts are still downloadable one day before scheduled expiry; manual and editorial acceptance remain incomplete.
+
+---
+
 ## Latest verified checkpoint — 3 December 2026 (Asia/Kolkata)
 
 - PR [#28](https://github.com/piyushimself/files/pull/28) was merged on 29 November 2026. Merge commit: `17f7e1a80786b7f64b8ccddb5de6842bf4ceef2f`. Main now points to that exact commit.
