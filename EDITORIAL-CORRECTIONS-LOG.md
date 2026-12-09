@@ -88,7 +88,7 @@ Counting unit: age-band entries as listed in the contents page. This is **not** 
 
 ### Corrections made in a separate derivative
 
-Generated file: `Global_Kids_Books_Complete_Guide_editorially-corrected_v3.pdf` (30 pages; SHA-256 `783e893cc3ec40f14130f389b8f13521c6d92eeaf5e2a5e576255aca60414245`). This is a separate deliverable, not a replacement for the original upload.
+Generated file: `Global_Kids_Books_Complete_Guide_editorially-corrected_v3.pdf` (30 pages; SHA-256 `6d3eb5f9f18414ec0a467f7cea1b1eb5b8f0d61d7f6a6075add5b7d0093b890d`). This is a separate deliverable, not a replacement for the original upload.
 
 - Cover: changed “600+” to “317 age-band entries”; removed the unverified “50+ countries” count; changed the claim of being fully sequenced by developmental stage to a description of eight broad age bands.
 - Page 2: removed uncited claims that cultural exposure reliably produces higher empathy, vocabulary, critical thinking and resilience; removed the claim that the age bands align to developmental milestones. Replaced them with qualified, non-causal descriptions and a reminder that age bands are browsing guidance.
@@ -133,6 +133,6 @@ A preliminary exact normalized title+author comparison found **16 repeated pairs
 
 *The House of the Scorpion* remains listed in the 9–10 band, but Simon & Schuster lists ages 12–99 (grades 7+). A warning was added to the 9–10 section; the book has not been moved until the age-band policy is applied consistently. Publisher source: https://www.simonandschuster.co.in/books/The-House-of-the-Scorpion/Nancy-Farmer/The-House-of-the-Scorpion/9780689852237
 
-**Current derivative:** `Global_Kids_Books_Complete_Guide_editorially-corrected_v3.pdf` (30 pages; SHA-256 `783e893cc3ec40f14130f389b8f13521c6d92eeaf5e2a5e576255aca60414245`). It includes the earlier count/narrative corrections plus the verified title, author and age-note changes.
+**Current derivative:** `Global_Kids_Books_Complete_Guide_editorially-corrected_v3.pdf` (30 pages; SHA-256 `6d3eb5f9f18414ec0a467f7cea1b1eb5b8f0d61d7f6a6075add5b7d0093b890d`). It includes the earlier count/narrative corrections plus the verified title, author and age-note changes.
 
 **Global Kids Books remains PARTIALLY CORRECTED — NOT COMPLETE.**
