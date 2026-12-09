@@ -8,7 +8,7 @@
 
 The review inspected the 30-page prior generated/layout-corrected derivative `Global_Kids_Books_Complete_Guide_layout-fixed2.pdf` from the working Library. It did not overwrite, rename or delete the original repository upload `Global_Kids_Books_Complete_Guide.pdf`.
 
-A separate corrected derivative was generated in the active work session as `Global_Kids_Books_Complete_Guide_editorially-corrected_v1.pdf` (30 pages; SHA-256: `479183c3b23ef48be9e409a6f089e76b48c381f0a23f9bb3d9748c461ebe13e1`). It is supplied separately in the conversation and is not represented as a committed repository source file.
+A separate corrected derivative was generated in the active work session as `Global_Kids_Books_Complete_Guide_editorially-corrected_v3.pdf` (30 pages; SHA-256: `783e893cc3ec40f14130f389b8f13521c6d92eeaf5e2a5e576255aca60414245`). It is supplied separately in the conversation and is not represented as a committed repository source file.
 
 ## 1. Count reconciliation
 
@@ -38,25 +38,66 @@ The “50+ countries” claim was not independently established from a canonical
 | 2 | Uncited causal claims that culturally diverse stories reliably produce higher empathy, vocabulary, critical thinking and resilience | Replaced with a qualified description of the guide's purpose and the perspectives stories may introduce. |
 | 2 | Age bands claimed to align with cognitive and emotional development milestones | Clarified that bands are broad browsing suggestions, not validated milestones or fixed reading levels. |
 | 4 | “Any book at this stage is brain-building gold” | Replaced with a practical tip to follow the baby's attention and pause when needed. |
-| 17 | Implied requirement to read at least one book from every continent | Replaced with an interest-led discussion suggestion. |
+| 17 | Implied requirement to read at least one book from every continent | Replaced with an interest-led discussion suggestion and a publisher-age warning for *The House of the Scorpion* (listed in this section but publisher-listed for ages 12+). |
 | 26 | Unsupported claim that reading at this age builds lifelong emotional intelligence and critical thinking | Replaced with a discussion prompt. Added a caution that some titles contain mature themes and editions should be reviewed before selection. |
 | 29 | Unsupported/absolute claims about neural pathways, 50+ countries, rereading mastery, question-led learning, parental reading habits, library visits, lifelong negative associations and rewards | Reworded as practical, non-causal suggestions without numerical or lifelong outcome claims. |
 
 ## 3. Validation
 
-- Recalculated the eight contents-page counts: 317.
+- Parsed all 317 catalogue rows from the age-band tables. Per-band row counts exactly match the contents page: 39, 39, 46, 44, 39, 33, 31 and 46 (317 total).
 - Confirmed the corrected derivative retains 30 pages. Page 13 was already blank in the inspected source derivative.
 - Re-extracted the corrected PDF text and confirmed the “600+”, “50+ countries”, “neural pathways”, “higher empathy scores”, developmental-alignment and other identified unsupported claims no longer appear.
-- Rendered and visually inspected changed pages 1, 2, 4, 17, 26 and 29.
+- Rendered and visually inspected changed pages 1, 2, 4, 17, 18, 25, 26, 27 and 29.
 - No original source upload was modified.
 
 ## 4. Remaining work — not closed
 
 1. **Overlap with `Global_Kids_Reading_Guide_FINAL (1).pdf`:** the previously reported ~55% overlap has not been independently reproduced. The comparison PDF was not available in Library retrieval. It requires both complete files and a documented matching rule using title, author and edition.
-2. **Unique work count:** 317 is the age-band entry total only. Duplicate works, repeat recommendations and distinct editions still need reconciliation.
-3. **Bibliographic accuracy:** author names, exact titles, publication/edition/translation metadata and origin classifications have not been checked record by record.
-4. **Age suitability:** the new mature-content note for ages 15–17 is a caution only. A title-by-title suitability and content-note review across all eight bands remains open.
+2. **Repeated entries:** a preliminary exact normalized title+author match found 16 repeated pairs (32 entries) across age bands, leaving 301 distinct normalized title-author pairs. This is not a unique-work count: editions, retellings and intentional re-reading are not distinguished.
+3. **Bibliographic accuracy:** a first source-verified pass corrected three visible issues (full title of *The Absolutely True Diary of a Part-Time Indian*; author name Frances Hodgson Burnett for *The Secret Garden* and *A Little Princess*; missing-glyph rendering of Ryszard Kapuscinski). The remaining entries still require record-level title/author/edition/translation and origin checks.
+4. **Age suitability:** *The House of the Scorpion* appears in the 9–10 band, while its publisher lists ages 12+. A specific warning was added, but the title has not been moved pending a consistent age-band policy. A title-by-title suitability and content-note review across all eight bands remains open.
 5. **Research and advice:** the derivative removes unsupported causal claims, but no new empirical claim has been added. If research claims are reintroduced, they require appropriate sources and careful wording.
 6. **Links, bibliography and rights:** external URLs, bibliography completeness and publication permission remain unverified. This work does not grant publication or republication clearance.
 
 **Disposition:** the count and selected narrative claims are corrected in a separate derivative. Global Kids Books remains **PARTIALLY CORRECTED — NOT COMPLETE**.
+
+## 5. Record-level count, duplicate and metadata checks
+
+A row parser extracted 317 title-author entries from the catalogue tables and matched each age-band total to the contents page. The compact manifest `GLOBAL-KIDS-BOOKS-ENTRY-MANIFEST_COMPACT.csv` contains the 317 entries with page references and repeat-group identifiers (SHA-256: `6329b71ee894eaee66a79c16e31df0bcd1b85c5a6f49de869b72e40b54d554c1`). It is supplied separately in the conversation.
+
+The exact normalized title+author pass found these repeated pairs:
+
+| Title | Author | Age bands |
+|---|---|---|
+| The Tiger Who Came to Tea | Judith Kerr | 0–2; 5–6 |
+| Lalani of the Distant Sea | Erin Entrada Kelly | 5–6; 7–8 |
+| The Little Black Fish | Samad Behrangi | 7–8; 11–12 |
+| Emil and the Detectives | Erich Kästner | 7–8; 11–12 |
+| Chinese Cinderella | Adeline Yen Mah | 9–10; 11–12 |
+| The Breadwinner | Deborah Ellis | 9–10; 13–14 |
+| The Garbage King | Elizabeth Laird | 9–10; 11–12 |
+| Journey to Jo'burg | Beverley Naidoo | 9–10; 11–12 |
+| Children of Blood and Bone | Tomi Adeyemi | 11–12; 13–14 |
+| The Diary of a Young Girl | Anne Frank | 11–12; 13–14 |
+| Esperanza Rising | Pam Muñoz Ryan | 11–12; 13–14 |
+| The Kite Runner | Khaled Hosseini | 13–14; 15–17 |
+| The Famished Road | Ben Okri | 13–14; 15–17 |
+| The Book Thief | Markus Zusak | 13–14; 15–17 |
+| The Alchemist | Paulo Coelho | 13–14; 15–17 |
+| Never Let Me Go | Kazuo Ishiguro | 13–14; 15–17 |
+
+These repeated entries are not automatically errors; some may be intentional re-reading suggestions. They should remain visible until an editorial rule decides whether repeats are intended and whether the same edition is being listed.
+
+### Publisher-verified metadata corrections in v3
+
+- Page 25: `The Absolutely True Diary of a Rez` was restored to the full title, *The Absolutely True Diary of a Part-Time Indian*, by Sherman Alexie. The publisher lists the full title and author: https://www.hachettebookgroup.com/titles/sherman-alexie/the-absolutely-true-diary-of-a-part-time-indian/9780316013680/
+- Page 18: `Frances Burnett` was corrected to Frances Hodgson Burnett for both *The Secret Garden* and *A Little Princess*. Official publisher pages: https://www.simonandschuster.co.in/books/The-Secret-Garden/Frances-Hodgson-Burnett/Aladdin-Classics/9780689831416 and https://www.simonandschuster.co.in/books/A-Little-Princess/Frances-Hodgson-Burnett/Aladdin-Classics/9780689844072
+- Page 27: missing glyphs in the rendering of Ryszard Kapuściński were replaced with the publisher-style ASCII transliteration `Ryszard Kapuscinski` in the PDF. Penguin lists the author as Ryszard Kapuscinski: https://www.penguin.co.uk/books/26115/the-shadow-of-the-sun-by-kapuscinski-ryszard/9780141928753
+
+### Age-band issue recorded
+
+*The House of the Scorpion* remains in the 9–10 section, but the publisher lists ages 12–99 (and grades 7+). A note was added to the section to prevent readers treating it as a 9–10 recommendation. It is not moved until the age-band policy is applied consistently across all entries. Publisher source: https://www.simonandschuster.co.in/books/The-House-of-the-Scorpion/Nancy-Farmer/The-House-of-the-Scorpion/9780689852237
+
+**Current corrected derivative:** `Global_Kids_Books_Complete_Guide_editorially-corrected_v3.pdf` — 30 pages, SHA-256 `783e893cc3ec40f14130f389b8f13521c6d92eeaf5e2a5e576255aca60414245`.
+
+**Disposition remains PARTIALLY CORRECTED — NOT COMPLETE.**
