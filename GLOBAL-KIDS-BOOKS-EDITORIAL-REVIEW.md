@@ -8,7 +8,7 @@
 
 The review inspected the 30-page prior generated/layout-corrected derivative `Global_Kids_Books_Complete_Guide_layout-fixed2.pdf` from the working Library. It did not overwrite, rename or delete the original repository upload `Global_Kids_Books_Complete_Guide.pdf`.
 
-A separate corrected derivative was generated in the active work session as `Global_Kids_Books_Complete_Guide_editorially-corrected_v3.pdf` (30 pages; SHA-256: `783e893cc3ec40f14130f389b8f13521c6d92eeaf5e2a5e576255aca60414245`). It is supplied separately in the conversation and is not represented as a committed repository source file.
+A separate corrected derivative was generated in the active work session as `Global_Kids_Books_Complete_Guide_editorially-corrected_v3.pdf` (30 pages; SHA-256: `6d3eb5f9f18414ec0a467f7cea1b1eb5b8f0d61d7f6a6075add5b7d0093b890d`). It is supplied separately in the conversation and is not represented as a committed repository source file.
 
 ## 1. Count reconciliation
 
@@ -98,6 +98,6 @@ These repeated entries are not automatically errors; some may be intentional re-
 
 *The House of the Scorpion* remains in the 9–10 section, but the publisher lists ages 12–99 (and grades 7+). A note was added to the section to prevent readers treating it as a 9–10 recommendation. It is not moved until the age-band policy is applied consistently across all entries. Publisher source: https://www.simonandschuster.co.in/books/The-House-of-the-Scorpion/Nancy-Farmer/The-House-of-the-Scorpion/9780689852237
 
-**Current corrected derivative:** `Global_Kids_Books_Complete_Guide_editorially-corrected_v3.pdf` — 30 pages, SHA-256 `783e893cc3ec40f14130f389b8f13521c6d92eeaf5e2a5e576255aca60414245`.
+**Current corrected derivative:** `Global_Kids_Books_Complete_Guide_editorially-corrected_v3.pdf` — 30 pages, SHA-256 `6d3eb5f9f18414ec0a467f7cea1b1eb5b8f0d61d7f6a6075add5b7d0093b890d`.
 
 **Disposition remains PARTIALLY CORRECTED — NOT COMPLETE.**
