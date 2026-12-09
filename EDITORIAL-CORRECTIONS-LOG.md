@@ -88,7 +88,7 @@ Counting unit: age-band entries as listed in the contents page. This is **not** 
 
 ### Corrections made in a separate derivative
 
-Generated file: `Global_Kids_Books_Complete_Guide_editorially-corrected_v1.pdf` (30 pages; SHA-256 `479183c3b23ef48be9e409a6f089e76b48c381f0a23f9bb3d9748c461ebe13e1`). This is a separate deliverable, not a replacement for the original upload.
+Generated file: `Global_Kids_Books_Complete_Guide_editorially-corrected_v3.pdf` (30 pages; SHA-256 `783e893cc3ec40f14130f389b8f13521c6d92eeaf5e2a5e576255aca60414245`). This is a separate deliverable, not a replacement for the original upload.
 
 - Cover: changed “600+” to “317 age-band entries”; removed the unverified “50+ countries” count; changed the claim of being fully sequenced by developmental stage to a description of eight broad age bands.
 - Page 2: removed uncited claims that cultural exposure reliably produces higher empathy, vocabulary, critical thinking and resilience; removed the claim that the age bands align to developmental milestones. Replaced them with qualified, non-causal descriptions and a reminder that age bands are browsing guidance.
@@ -115,3 +115,24 @@ Generated file: `Global_Kids_Books_Complete_Guide_editorially-corrected_v1.pdf` 
 **Global Kids Books status: PARTIALLY CORRECTED — NOT COMPLETE.**
 
 **Preservation check:** no original source upload was overwritten, renamed or deleted.
+
+
+## Global Kids Books — expanded verification (9 December 2026)
+
+The table-level parser extracted all **317** entries. Per-age-band row counts match the contents page exactly: 0–2: 39; 3–4: 39; 5–6: 46; 7–8: 44; 9–10: 39; 11–12: 33; 13–14: 31; 15–17: 46.
+
+A preliminary exact normalized title+author comparison found **16 repeated pairs** (32 entries), leaving 301 distinct normalized title-author pairs. These are not automatically errors; some may be intentional repeats or re-reading suggestions. Edition-level identity and intent remain unresolved. A 317-row manifest with source page and repeat-group identifiers is supplied separately as `GLOBAL-KIDS-BOOKS-ENTRY-MANIFEST_COMPACT.csv` (SHA-256: `6329b71ee894eaee66a79c16e31df0bcd1b85c5a6f49de869b72e40b54d554c1`).
+
+### Source-verified metadata corrections in v3
+
+- Page 25: `The Absolutely True Diary of a Rez` corrected to *The Absolutely True Diary of a Part-Time Indian* by Sherman Alexie. Publisher source: https://www.hachettebookgroup.com/titles/sherman-alexie/the-absolutely-true-diary-of-a-part-time-indian/9780316013680/
+- Page 18: `Frances Burnett` corrected to Frances Hodgson Burnett for *The Secret Garden* and *A Little Princess*. Publisher sources: https://www.simonandschuster.co.in/books/The-Secret-Garden/Frances-Hodgson-Burnett/Aladdin-Classics/9780689831416 and https://www.simonandschuster.co.in/books/A-Little-Princess/Frances-Hodgson-Burnett/Aladdin-Classics/9780689844072
+- Page 27: missing glyphs in Ryszard Kapuściński's surname corrected to the publisher-style ASCII rendering `Ryszard Kapuscinski`. Publisher source: https://www.penguin.co.uk/books/26115/the-shadow-of-the-sun-by-kapuscinski-ryszard/9780141928753
+
+### Age-band warning
+
+*The House of the Scorpion* remains listed in the 9–10 band, but Simon & Schuster lists ages 12–99 (grades 7+). A warning was added to the 9–10 section; the book has not been moved until the age-band policy is applied consistently. Publisher source: https://www.simonandschuster.co.in/books/The-House-of-the-Scorpion/Nancy-Farmer/The-House-of-the-Scorpion/9780689852237
+
+**Current derivative:** `Global_Kids_Books_Complete_Guide_editorially-corrected_v3.pdf` (30 pages; SHA-256 `783e893cc3ec40f14130f389b8f13521c6d92eeaf5e2a5e576255aca60414245`). It includes the earlier count/narrative corrections plus the verified title, author and age-note changes.
+
+**Global Kids Books remains PARTIALLY CORRECTED — NOT COMPLETE.**
