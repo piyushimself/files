@@ -57,9 +57,61 @@ A finding is complete only when the corrected derivative is saved, its source ev
 
 | Collection | Finding | Current status |
 |---|---|---|
-| Global Kids Books | 317 age-band entries versus 600+ headline; substantial overlap between two guides; uncited developmental claims | Open — source-level reconciliation required |
+| Global Kids Books | 317 age-band entries versus 600+ headline; substantial overlap between two guides; uncited developmental claims | Partial — count and narrative claims corrected in a separate derivative; overlap and record-level review remain open |
 | Cinema 900 | 300 / 900 / 835 counts conflict; counting and deduplication rule unsettled | Open — record-level reconciliation required |
 | Asian Books | Scope decision pending; 25 placeholder markers and 40 “Not Asian” statements | Open — editorial scope decision required |
 | Other catalogues | Count, URL, licence, bibliography, quotation, attribution, metadata, age suitability and ratings-provenance checks | Open — itemized source review required |
 
 **No original source file has been changed by creating this log.**
+
+## Global Kids Books — first editorial correction pass (9 December 2026)
+
+**Source inspected:** `Global_Kids_Books_Complete_Guide_layout-fixed2.pdf`, a 30-page prior generated/layout-corrected derivative available in the working Library. The original repository upload `Global_Kids_Books_Complete_Guide.pdf` and all original uploads remain unchanged.
+
+### Verified count
+
+The contents page lists eight age-band entry counts:
+
+| Age band | Listed entries |
+|---|---:|
+| 0–2 | 39 |
+| 3–4 | 39 |
+| 5–6 | 46 |
+| 7–8 | 44 |
+| 9–10 | 39 |
+| 11–12 | 33 |
+| 13–14 | 31 |
+| 15–17 | 46 |
+| **Total** | **317** |
+
+Counting unit: age-band entries as listed in the contents page. This is **not** a count of unique works: repeated titles across age bands and duplicate editions have not yet been deduplicated. The cover's “600+” claim was therefore unsupported by the guide's own displayed counts.
+
+### Corrections made in a separate derivative
+
+Generated file: `Global_Kids_Books_Complete_Guide_editorially-corrected_v1.pdf` (30 pages; SHA-256 `479183c3b23ef48be9e409a6f089e76b48c381f0a23f9bb3d9748c461ebe13e1`). This is a separate deliverable, not a replacement for the original upload.
+
+- Cover: changed “600+” to “317 age-band entries”; removed the unverified “50+ countries” count; changed the claim of being fully sequenced by developmental stage to a description of eight broad age bands.
+- Page 2: removed uncited claims that cultural exposure reliably produces higher empathy, vocabulary, critical thinking and resilience; removed the claim that the age bands align to developmental milestones. Replaced them with qualified, non-causal descriptions and a reminder that age bands are browsing guidance.
+- Page 4: removed the “brain-building gold” claim and made the infant-reading tip responsive to the baby's attention.
+- Page 17: removed the implied requirement to read at least one book from every continent.
+- Page 26: removed the unsupported claim that reading at this age builds lifelong emotional intelligence and critical thinking; added a note to review mature themes and individual editions before choosing.
+- Page 29: revised claims about neural pathways, country totals, rereading, question-led learning, parental reading habits, weekly library visits, lifelong negative associations and reward-based reading milestones.
+
+### Validation performed
+
+- Confirmed the eight contents-page counts sum to 317.
+- Confirmed the corrected derivative retains 30 pages; page 13 was already blank in the inspected source derivative.
+- Re-extracted text and confirmed the “600+”, “50+ countries”, “neural pathways”, “higher empathy scores”, developmental-alignment and other identified unsupported claims no longer appear in the corrected output.
+- Rendered and visually inspected changed pages 1, 2, 4, 17, 26 and 29. Original source files were not edited.
+
+### Remaining open work — Global Kids Books
+
+1. The reported ~55% overlap with `Global_Kids_Reading_Guide_FINAL (1).pdf` has **not** been independently reproduced in this pass. The comparison source was not available in the Library retrieval results. Do not treat the overlap as confirmed or resolved until both complete files can be compared using a documented title/author/edition matching rule.
+2. The exact number of distinct countries/origins is not verified. The “50+ countries” claim was removed rather than replaced with another unverified number.
+3. The 317 entries still require record-level review for duplicate works, author/title accuracy, editions, translations, origin labels and age-band placement.
+4. Mature-content suitability requires a title-by-title review across all age bands. The new note on the 15–17 section is a caution, not a completed suitability audit.
+5. Bibliography, publication details, external links and rights/permission status remain unverified. This derivative is not publication or rights clearance.
+
+**Global Kids Books status: PARTIALLY CORRECTED — NOT COMPLETE.**
+
+**Preservation check:** no original source upload was overwritten, renamed or deleted.
