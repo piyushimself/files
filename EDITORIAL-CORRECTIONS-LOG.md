@@ -147,3 +147,11 @@ The v4 derivative marks the row **HOLD**, removes the unsupported generic author
 Manifest entry `GKB-312` is marked held. The record may be restored or corrected if an editor supplies a traceable citation.
 
 **Current derivative:** `Global_Kids_Books_Complete_Guide_editorially-corrected_v4.pdf` (30 pages; SHA-256 `c40b705b87992ed99d223ccf533c2a06a16c370f8ac042a992c6e1692455e684`). Manifest SHA-256: `6cf319fef5a8bbf58cc22be7a0f2a54e0cd203f9158a8584add126c385b0072d`.
+
+
+### Cinema 900 and Asian Books — current source-access blocker
+
+- Repository paths confirmed: `cinema_900 (1).pdf` (197,357 bytes) and `asian_books_curriculum.pdf` (125,870 bytes). No local Library copies were available in this session. The repository connector exposes them as binary PDF content, not inspectable page text; no edits were made to either original.
+- Related HTML collections were checked only as context: `cinematic-database (1).html` has 1,124 rows and `cinematic_canon (1).html` has 1,413 records, with 637 normalized-title matches. These are distinct collections and cannot resolve the Cinema 900 PDF's 300/900/835 discrepancy.
+- Asian Books still has 25 placeholder markers and 40 “Not Asian” statements; the strict-Asian versus comparative Asian/world scope must be settled before classification or replacement.
+- **Next required input:** attach both PDFs in chat or provide accessible local copies. Do not infer source corrections from the related HTML collections.
