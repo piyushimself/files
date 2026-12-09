@@ -88,7 +88,7 @@ Counting unit: age-band entries as listed in the contents page. This is **not** 
 
 ### Corrections made in a separate derivative
 
-Generated file: `Global_Kids_Books_Complete_Guide_editorially-corrected_v3.pdf` (30 pages; SHA-256 `6d3eb5f9f18414ec0a467f7cea1b1eb5b8f0d61d7f6a6075add5b7d0093b890d`). This is a separate deliverable, not a replacement for the original upload.
+Generated file: `Global_Kids_Books_Complete_Guide_editorially-corrected_v4.pdf` (30 pages; SHA-256 `c40b705b87992ed99d223ccf533c2a06a16c370f8ac042a992c6e1692455e684`). This is a separate deliverable, not a replacement for the original upload.
 
 - Cover: changed “600+” to “317 age-band entries”; removed the unverified “50+ countries” count; changed the claim of being fully sequenced by developmental stage to a description of eight broad age bands.
 - Page 2: removed uncited claims that cultural exposure reliably produces higher empathy, vocabulary, critical thinking and resilience; removed the claim that the age bands align to developmental milestones. Replaced them with qualified, non-causal descriptions and a reminder that age bands are browsing guidance.
@@ -121,7 +121,7 @@ Generated file: `Global_Kids_Books_Complete_Guide_editorially-corrected_v3.pdf` 
 
 The table-level parser extracted all **317** entries. Per-age-band row counts match the contents page exactly: 0–2: 39; 3–4: 39; 5–6: 46; 7–8: 44; 9–10: 39; 11–12: 33; 13–14: 31; 15–17: 46.
 
-A preliminary exact normalized title+author comparison found **16 repeated pairs** (32 entries), leaving 301 distinct normalized title-author pairs. These are not automatically errors; some may be intentional repeats or re-reading suggestions. Edition-level identity and intent remain unresolved. A 317-row manifest with source page and repeat-group identifiers is supplied separately as `GLOBAL-KIDS-BOOKS-ENTRY-MANIFEST_COMPACT.csv` (SHA-256: `6329b71ee894eaee66a79c16e31df0bcd1b85c5a6f49de869b72e40b54d554c1`).
+A preliminary exact normalized title+author comparison found **16 repeated pairs** (32 entries), leaving 301 distinct normalized title-author pairs. These are not automatically errors; some may be intentional repeats or re-reading suggestions. Edition-level identity and intent remain unresolved. A 317-row manifest with source page and repeat-group identifiers is supplied separately as `GLOBAL-KIDS-BOOKS-ENTRY-MANIFEST_COMPACT.csv` (SHA-256: `6cf319fef5a8bbf58cc22be7a0f2a54e0cd203f9158a8584add126c385b0072d`).
 
 ### Source-verified metadata corrections in v3
 
@@ -133,6 +133,17 @@ A preliminary exact normalized title+author comparison found **16 repeated pairs
 
 *The House of the Scorpion* remains listed in the 9–10 band, but Simon & Schuster lists ages 12–99 (grades 7+). A warning was added to the 9–10 section; the book has not been moved until the age-band policy is applied consistently. Publisher source: https://www.simonandschuster.co.in/books/The-House-of-the-Scorpion/Nancy-Farmer/The-House-of-the-Scorpion/9780689852237
 
-**Current derivative:** `Global_Kids_Books_Complete_Guide_editorially-corrected_v3.pdf` (30 pages; SHA-256 `6d3eb5f9f18414ec0a467f7cea1b1eb5b8f0d61d7f6a6075add5b7d0093b890d`). It includes the earlier count/narrative corrections plus the verified title, author and age-note changes.
+**Current derivative:** `Global_Kids_Books_Complete_Guide_editorially-corrected_v4.pdf` (30 pages; SHA-256 `c40b705b87992ed99d223ccf533c2a06a16c370f8ac042a992c6e1692455e684`). It includes the earlier count/narrative corrections plus the verified title, author and age-note changes.
 
 **Global Kids Books remains PARTIALLY CORRECTED — NOT COMPLETE.**
+
+
+### Additional held record — page 28
+
+`The Diary of a Young Bride` is attributed only to `Various Middle Eastern authors`, with no editor, publisher, ISBN or edition. Targeted exact-title searches did not surface a reliable publisher/catalogue record matching that title and attribution. This is **not** proof that the title does not exist; it is insufficient bibliographic evidence for a reader-facing recommendation.
+
+The v4 derivative marks the row **HOLD**, removes the unsupported generic author attribution, and tells readers not to recommend it until the exact title, author/editor, publisher and ISBN are verified. The 317 row count still includes this held record; it must not be described as 317 verified recommendations.
+
+Manifest entry `GKB-312` is marked held. The record may be restored or corrected if an editor supplies a traceable citation.
+
+**Current derivative:** `Global_Kids_Books_Complete_Guide_editorially-corrected_v4.pdf` (30 pages; SHA-256 `c40b705b87992ed99d223ccf533c2a06a16c370f8ac042a992c6e1692455e684`). Manifest SHA-256: `6cf319fef5a8bbf58cc22be7a0f2a54e0cd203f9158a8584add126c385b0072d`.
