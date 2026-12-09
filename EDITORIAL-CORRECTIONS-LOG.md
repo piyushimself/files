@@ -88,7 +88,7 @@ Counting unit: age-band entries as listed in the contents page. This is **not** 
 
 ### Corrections made in a separate derivative
 
-Generated file: `Global_Kids_Books_Complete_Guide_editorially-corrected_v4.pdf` (30 pages; SHA-256 `c40b705b87992ed99d223ccf533c2a06a16c370f8ac042a992c6e1692455e684`). This is a separate deliverable, not a replacement for the original upload.
+Generated file: `Global_Kids_Books_Complete_Guide_editorially-corrected_v6.pdf` (30 pages; SHA-256 `79b5473101c83297a54f4ee228b9f1fc13119bd3f31bc798fff3d539b908bd30`). This is a separate deliverable, not a replacement for the original upload.
 
 - Cover: changed “600+” to “317 age-band entries”; removed the unverified “50+ countries” count; changed the claim of being fully sequenced by developmental stage to a description of eight broad age bands.
 - Page 2: removed uncited claims that cultural exposure reliably produces higher empathy, vocabulary, critical thinking and resilience; removed the claim that the age bands align to developmental milestones. Replaced them with qualified, non-causal descriptions and a reminder that age bands are browsing guidance.
@@ -121,7 +121,7 @@ Generated file: `Global_Kids_Books_Complete_Guide_editorially-corrected_v4.pdf` 
 
 The table-level parser extracted all **317** entries. Per-age-band row counts match the contents page exactly: 0–2: 39; 3–4: 39; 5–6: 46; 7–8: 44; 9–10: 39; 11–12: 33; 13–14: 31; 15–17: 46.
 
-A preliminary exact normalized title+author comparison found **16 repeated pairs** (32 entries), leaving 301 distinct normalized title-author pairs. These are not automatically errors; some may be intentional repeats or re-reading suggestions. Edition-level identity and intent remain unresolved. A 317-row manifest with source page and repeat-group identifiers is supplied separately as `GLOBAL-KIDS-BOOKS-ENTRY-MANIFEST_COMPACT.csv` (SHA-256: `6cf319fef5a8bbf58cc22be7a0f2a54e0cd203f9158a8584add126c385b0072d`).
+A preliminary exact normalized title+author comparison found **16 repeated pairs** (32 entries), leaving 301 distinct normalized title-author pairs. These are not automatically errors; some may be intentional repeats or re-reading suggestions. Edition-level identity and intent remain unresolved. A 317-row manifest with source page and repeat-group identifiers is supplied separately as `GLOBAL-KIDS-BOOKS-ENTRY-MANIFEST_COMPACT.csv` (SHA-256: `bc457d7278099048c87aa6b45cbc88f992a14db556d67fdb42ea70d50eadadc6`).
 
 ### Source-verified metadata corrections in v3
 
@@ -133,7 +133,7 @@ A preliminary exact normalized title+author comparison found **16 repeated pairs
 
 *The House of the Scorpion* remains listed in the 9–10 band, but Simon & Schuster lists ages 12–99 (grades 7+). A warning was added to the 9–10 section; the book has not been moved until the age-band policy is applied consistently. Publisher source: https://www.simonandschuster.co.in/books/The-House-of-the-Scorpion/Nancy-Farmer/The-House-of-the-Scorpion/9780689852237
 
-**Current derivative:** `Global_Kids_Books_Complete_Guide_editorially-corrected_v4.pdf` (30 pages; SHA-256 `c40b705b87992ed99d223ccf533c2a06a16c370f8ac042a992c6e1692455e684`). It includes the earlier count/narrative corrections plus the verified title, author and age-note changes.
+**Current derivative:** `Global_Kids_Books_Complete_Guide_editorially-corrected_v6.pdf` (30 pages; SHA-256 `79b5473101c83297a54f4ee228b9f1fc13119bd3f31bc798fff3d539b908bd30`). It includes the earlier count/narrative corrections plus the verified title, author and age-note changes.
 
 **Global Kids Books remains PARTIALLY CORRECTED — NOT COMPLETE.**
 
@@ -146,7 +146,7 @@ The v4 derivative marks the row **HOLD**, removes the unsupported generic author
 
 Manifest entry `GKB-312` is marked held. The record may be restored or corrected if an editor supplies a traceable citation.
 
-**Current derivative:** `Global_Kids_Books_Complete_Guide_editorially-corrected_v4.pdf` (30 pages; SHA-256 `c40b705b87992ed99d223ccf533c2a06a16c370f8ac042a992c6e1692455e684`). Manifest SHA-256: `6cf319fef5a8bbf58cc22be7a0f2a54e0cd203f9158a8584add126c385b0072d`.
+**Current derivative:** `Global_Kids_Books_Complete_Guide_editorially-corrected_v6.pdf` (30 pages; SHA-256 `79b5473101c83297a54f4ee228b9f1fc13119bd3f31bc798fff3d539b908bd30`). Manifest SHA-256: `bc457d7278099048c87aa6b45cbc88f992a14db556d67fdb42ea70d50eadadc6`.
 
 
 ### Cinema 900 and Asian Books — current source-access blocker
@@ -155,3 +155,16 @@ Manifest entry `GKB-312` is marked held. The record may be restored or corrected
 - Related HTML collections were checked only as context: `cinematic-database (1).html` has 1,124 rows and `cinematic_canon (1).html` has 1,413 records, with 637 normalized-title matches. These are distinct collections and cannot resolve the Cinema 900 PDF's 300/900/835 discrepancy.
 - Asian Books still has 25 placeholder markers and 40 “Not Asian” statements; the strict-Asian versus comparative Asian/world scope must be settled before classification or replacement.
 - **Next required input:** attach both PDFs in chat or provide accessible local copies. Do not infer source corrections from the related HTML collections.
+
+
+### Additional 13–14 age-band corrections in v6
+
+- The section now warns that some entries are adult novels or selected excerpts, not only YA books.
+- `Jade City` is marked “not a 13–14 recommendation” because the author's official site says it is suitable for adult readers: https://www.fondalee.com/books/jade-city/
+- `A Long Way Gone` now notes that Common Sense Media lists ages 14–18 and recommends context for readers aged 14+: https://www.commonsensemedia.org/book-reviews/a-long-way-gone-memoirs-of-a-boy-soldier
+- `Half of a Yellow Sun` is explicitly labelled as an adult novel with selected excerpts only: https://www.chimamanda.com/half-of-a-yellow-sun/
+- `Americanah (YA sections)` was changed to `Americanah (excerpts)`. The author and publisher describe the work as a novel; the guide did not identify a YA edition or the selected passage range: https://www.chimamanda.com/americanah/ and https://www.penguinrandomhouse.com/books/878/americanah-by-chimamanda-ngozi-adichie/
+
+The 317-row manifest now carries review-status notes for six entries: the held bibliographic record and five age/excerpt flags. This does not complete the age-suitability review.
+
+**Current derivative:** `Global_Kids_Books_Complete_Guide_editorially-corrected_v6.pdf` (30 pages; SHA-256 `79b5473101c83297a54f4ee228b9f1fc13119bd3f31bc798fff3d539b908bd30`). Manifest SHA-256: `bc457d7278099048c87aa6b45cbc88f992a14db556d67fdb42ea70d50eadadc6`.
