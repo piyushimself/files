@@ -112,3 +112,14 @@ In v4, the entry is visibly marked **HOLD**; the author/editor field is replaced
 The manifest marks entry `GKB-312` with status `Held - no traceable bibliographic record found; verify before recommending`.
 
 This is a verification hold, not a claim that the title is fictitious. If an editor supplies the exact edition, author/editor, publisher and ISBN, the record can be restored or corrected.
+
+
+## 7. Remaining source-access blockers — Cinema 900 and Asian Books
+
+The repository contains `cinema_900 (1).pdf` (197,357 bytes) and `asian_books_curriculum.pdf` (125,870 bytes). No local Library copies were available in this work session. The connected repository interface exposes these as binary PDF content rather than readable page text, so a reliable page-by-page correction cannot be made from the current session. The public Actions workflow also explicitly avoids extracting source documents into public logs or downloadable artifacts. **No edits were made to either original PDF.**
+
+For Cinema 900, related HTML collections were inspected as context: `cinematic-database (1).html` contains 1,124 rows and `cinematic_canon (1).html` contains 1,413 records, with 637 normalized-title matches between them. They are separate collections and are not a valid substitute for the Cinema 900 PDF's 300/900/835 reconciliation. No count has been inferred from them.
+
+For Asian Books, the known findings remain 25 placeholder markers and 40 “Not Asian” statements. The correction also depends on the intended scope: strict Asian literature, or Asian literature with comparative world-reading entries. No classification or placeholder replacement has been made without the PDF and an explicit scope rule.
+
+**Required to continue:** attach `cinema_900 (1).pdf` and `asian_books_curriculum.pdf` in the chat (or provide local copies through an accessible file source). This will allow source-page inspection without extracting private review material into public CI.
