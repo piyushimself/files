@@ -8,7 +8,7 @@
 
 The review inspected the 30-page prior generated/layout-corrected derivative `Global_Kids_Books_Complete_Guide_layout-fixed2.pdf` from the working Library. It did not overwrite, rename or delete the original repository upload `Global_Kids_Books_Complete_Guide.pdf`.
 
-A separate corrected derivative was generated in the active work session as `Global_Kids_Books_Complete_Guide_editorially-corrected_v4.pdf` (30 pages; SHA-256: `c40b705b87992ed99d223ccf533c2a06a16c370f8ac042a992c6e1692455e684`). It is supplied separately in the conversation and is not represented as a committed repository source file.
+A separate corrected derivative was generated in the active work session as `Global_Kids_Books_Complete_Guide_editorially-corrected_v6.pdf` (30 pages; SHA-256: `79b5473101c83297a54f4ee228b9f1fc13119bd3f31bc798fff3d539b908bd30`). It is supplied separately in the conversation and is not represented as a committed repository source file.
 
 ## 1. Count reconciliation
 
@@ -47,7 +47,7 @@ The “50+ countries” claim was not independently established from a canonical
 - Parsed all 317 catalogue rows from the age-band tables. Per-band row counts exactly match the contents page: 39, 39, 46, 44, 39, 33, 31 and 46 (317 total).
 - Confirmed the corrected derivative retains 30 pages. Page 13 was already blank in the inspected source derivative.
 - Re-extracted the corrected PDF text and confirmed the “600+”, “50+ countries”, “neural pathways”, “higher empathy scores”, developmental-alignment and other identified unsupported claims no longer appear.
-- Rendered and visually inspected changed pages 1, 2, 4, 17, 18, 25, 26, 27, 28 and 29.
+- Rendered and visually inspected changed pages 1, 2, 4, 17, 18, 23, 25, 26, 27, 28 and 29.
 - No original source upload was modified.
 
 ## 4. Remaining work — not closed
@@ -63,7 +63,7 @@ The “50+ countries” claim was not independently established from a canonical
 
 ## 5. Record-level count, duplicate and metadata checks
 
-A row parser extracted 317 title-author entries from the catalogue tables and matched each age-band total to the contents page. The compact manifest `GLOBAL-KIDS-BOOKS-ENTRY-MANIFEST_COMPACT.csv` contains the 317 entries with page references and repeat-group identifiers (SHA-256: `6cf319fef5a8bbf58cc22be7a0f2a54e0cd203f9158a8584add126c385b0072d`). It is supplied separately in the conversation.
+A row parser extracted 317 title-author entries from the catalogue tables and matched each age-band total to the contents page. The compact manifest `GLOBAL-KIDS-BOOKS-ENTRY-MANIFEST_COMPACT.csv` contains the 317 entries with page references and repeat-group identifiers (SHA-256: `bc457d7278099048c87aa6b45cbc88f992a14db556d67fdb42ea70d50eadadc6`). It is supplied separately in the conversation.
 
 The exact normalized title+author pass found these repeated pairs:
 
@@ -98,7 +98,7 @@ These repeated entries are not automatically errors; some may be intentional re-
 
 *The House of the Scorpion* remains in the 9–10 section, but the publisher lists ages 12–99 (and grades 7+). A note was added to the section to prevent readers treating it as a 9–10 recommendation. It is not moved until the age-band policy is applied consistently across all entries. Publisher source: https://www.simonandschuster.co.in/books/The-House-of-the-Scorpion/Nancy-Farmer/The-House-of-the-Scorpion/9780689852237
 
-**Current corrected derivative:** `Global_Kids_Books_Complete_Guide_editorially-corrected_v4.pdf` — 30 pages, SHA-256 `c40b705b87992ed99d223ccf533c2a06a16c370f8ac042a992c6e1692455e684`.
+**Current corrected derivative:** `Global_Kids_Books_Complete_Guide_editorially-corrected_v6.pdf` — 30 pages, SHA-256 `79b5473101c83297a54f4ee228b9f1fc13119bd3f31bc798fff3d539b908bd30`.
 
 **Disposition remains PARTIALLY CORRECTED — NOT COMPLETE.**
 
@@ -123,3 +123,15 @@ For Cinema 900, related HTML collections were inspected as context: `cinematic-d
 For Asian Books, the known findings remain 25 placeholder markers and 40 “Not Asian” statements. The correction also depends on the intended scope: strict Asian literature, or Asian literature with comparative world-reading entries. No classification or placeholder replacement has been made without the PDF and an explicit scope rule.
 
 **Required to continue:** attach `cinema_900 (1).pdf` and `asian_books_curriculum.pdf` in the chat (or provide local copies through an accessible file source). This will allow source-page inspection without extracting private review material into public CI.
+
+
+## 8. Age-band and excerpt corrections in v6
+
+The 13–14 section now states that it includes adult novels and selected excerpts, not only YA books, and asks readers to check age guidance and content notes for each edition.
+
+- **Jade City:** the author’s official page describes it as suitable for adult readers. The row is marked as not a 13–14 recommendation; it has not been silently moved to another band. Source: https://www.fondalee.com/books/jade-city/
+- **A Long Way Gone:** Common Sense Media lists publisher-recommended ages 14–18. The row now says to use it for age 14+ with context. This is a third-party age guide, not a publisher age label. Source: https://www.commonsensemedia.org/book-reviews/a-long-way-gone-memoirs-of-a-boy-soldier
+- **Half of a Yellow Sun:** the row now makes clear that it is an adult novel and the guide is offering selected excerpts only. Author/publisher description: https://www.chimamanda.com/half-of-a-yellow-sun/
+- **Americanah:** the label `Americanah (YA sections)` was changed to `Americanah (excerpts)`. The official author and publisher pages describe it as a novel; the guide did not identify a YA edition or provide the excerpt selection. The new wording avoids implying that a YA edition exists. Sources: https://www.chimamanda.com/americanah/ and https://www.penguinrandomhouse.com/books/878/americanah-by-chimamanda-ngozi-adichie/
+
+These are warnings and description corrections, not a complete age-suitability audit. The manifest marks the affected entries and records the evidence status.
