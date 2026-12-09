@@ -8,7 +8,7 @@
 
 The review inspected the 30-page prior generated/layout-corrected derivative `Global_Kids_Books_Complete_Guide_layout-fixed2.pdf` from the working Library. It did not overwrite, rename or delete the original repository upload `Global_Kids_Books_Complete_Guide.pdf`.
 
-A separate corrected derivative was generated in the active work session as `Global_Kids_Books_Complete_Guide_editorially-corrected_v3.pdf` (30 pages; SHA-256: `6d3eb5f9f18414ec0a467f7cea1b1eb5b8f0d61d7f6a6075add5b7d0093b890d`). It is supplied separately in the conversation and is not represented as a committed repository source file.
+A separate corrected derivative was generated in the active work session as `Global_Kids_Books_Complete_Guide_editorially-corrected_v4.pdf` (30 pages; SHA-256: `c40b705b87992ed99d223ccf533c2a06a16c370f8ac042a992c6e1692455e684`). It is supplied separately in the conversation and is not represented as a committed repository source file.
 
 ## 1. Count reconciliation
 
@@ -47,7 +47,7 @@ The “50+ countries” claim was not independently established from a canonical
 - Parsed all 317 catalogue rows from the age-band tables. Per-band row counts exactly match the contents page: 39, 39, 46, 44, 39, 33, 31 and 46 (317 total).
 - Confirmed the corrected derivative retains 30 pages. Page 13 was already blank in the inspected source derivative.
 - Re-extracted the corrected PDF text and confirmed the “600+”, “50+ countries”, “neural pathways”, “higher empathy scores”, developmental-alignment and other identified unsupported claims no longer appear.
-- Rendered and visually inspected changed pages 1, 2, 4, 17, 18, 25, 26, 27 and 29.
+- Rendered and visually inspected changed pages 1, 2, 4, 17, 18, 25, 26, 27, 28 and 29.
 - No original source upload was modified.
 
 ## 4. Remaining work — not closed
@@ -63,7 +63,7 @@ The “50+ countries” claim was not independently established from a canonical
 
 ## 5. Record-level count, duplicate and metadata checks
 
-A row parser extracted 317 title-author entries from the catalogue tables and matched each age-band total to the contents page. The compact manifest `GLOBAL-KIDS-BOOKS-ENTRY-MANIFEST_COMPACT.csv` contains the 317 entries with page references and repeat-group identifiers (SHA-256: `6329b71ee894eaee66a79c16e31df0bcd1b85c5a6f49de869b72e40b54d554c1`). It is supplied separately in the conversation.
+A row parser extracted 317 title-author entries from the catalogue tables and matched each age-band total to the contents page. The compact manifest `GLOBAL-KIDS-BOOKS-ENTRY-MANIFEST_COMPACT.csv` contains the 317 entries with page references and repeat-group identifiers (SHA-256: `6cf319fef5a8bbf58cc22be7a0f2a54e0cd203f9158a8584add126c385b0072d`). It is supplied separately in the conversation.
 
 The exact normalized title+author pass found these repeated pairs:
 
@@ -98,6 +98,17 @@ These repeated entries are not automatically errors; some may be intentional re-
 
 *The House of the Scorpion* remains in the 9–10 section, but the publisher lists ages 12–99 (and grades 7+). A note was added to the section to prevent readers treating it as a 9–10 recommendation. It is not moved until the age-band policy is applied consistently across all entries. Publisher source: https://www.simonandschuster.co.in/books/The-House-of-the-Scorpion/Nancy-Farmer/The-House-of-the-Scorpion/9780689852237
 
-**Current corrected derivative:** `Global_Kids_Books_Complete_Guide_editorially-corrected_v3.pdf` — 30 pages, SHA-256 `6d3eb5f9f18414ec0a467f7cea1b1eb5b8f0d61d7f6a6075add5b7d0093b890d`.
+**Current corrected derivative:** `Global_Kids_Books_Complete_Guide_editorially-corrected_v4.pdf` — 30 pages, SHA-256 `c40b705b87992ed99d223ccf533c2a06a16c370f8ac042a992c6e1692455e684`.
 
 **Disposition remains PARTIALLY CORRECTED — NOT COMPLETE.**
+
+
+## 6. One record held pending bibliographic verification
+
+The 15–17 section contains `The Diary of a Young Bride`, attributed only to `Various Middle Eastern authors`, with no editor, publisher, ISBN or edition. Targeted exact-title searches did not surface a reliable publisher or catalogue record matching that title and attribution. This does **not** prove that no such work exists; it means the entry is not currently traceable enough to recommend.
+
+In v4, the entry is visibly marked **HOLD**; the author/editor field is replaced with “No verifiable author/editor”, and the core lesson cell tells readers not to recommend it until a traceable citation is supplied. Page 2 also discloses that one entry is held. The 317 count remains a count of listed rows, including this held record; it is not a count of 317 verified recommendations.
+
+The manifest marks entry `GKB-312` with status `Held - no traceable bibliographic record found; verify before recommending`.
+
+This is a verification hold, not a claim that the title is fictitious. If an editor supplies the exact edition, author/editor, publisher and ISBN, the record can be restored or corrected.
