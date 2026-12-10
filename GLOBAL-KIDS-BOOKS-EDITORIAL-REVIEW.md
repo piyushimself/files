@@ -1,14 +1,14 @@
 # Global Kids Books — Editorial Review and First Correction Pass
 
 **Review date:** 9 December 2026  
-**Status:** Partially corrected; full review remains open  
+**Status:** Bounded first-pass deliverable complete; comprehensive catalogue review remains open  
 **Working branch:** `editorial/content-corrections-2026-12-09`
 
 ## Source and preservation
 
 The review inspected the 30-page prior generated/layout-corrected derivative `Global_Kids_Books_Complete_Guide_layout-fixed2.pdf` from the working Library. It did not overwrite, rename or delete the original repository upload `Global_Kids_Books_Complete_Guide.pdf`.
 
-A separate corrected derivative was generated in the active work session as `Global_Kids_Books_Complete_Guide_editorially-corrected_v6.pdf` (30 pages; SHA-256: `79b5473101c83297a54f4ee228b9f1fc13119bd3f31bc798fff3d539b908bd30`). It is supplied separately in the conversation and is not represented as a committed repository source file.
+A separate corrected derivative was generated in the active work session as `Global_Kids_Books_Complete_Guide_editorially-corrected_FINAL.pdf` (30 pages; SHA-256: `c8ea604b570d7413f5ab8854f2d30dac8337c60443061e8f71735fbc2fa2fb6f`). It is supplied separately in the conversation and is not represented as a committed repository source file.
 
 ## 1. Count reconciliation
 
@@ -53,17 +53,17 @@ The “50+ countries” claim was not independently established from a canonical
 ## 4. Remaining work — not closed
 
 1. **Overlap with `Global_Kids_Reading_Guide_FINAL (1).pdf`:** the previously reported ~55% overlap has not been independently reproduced. The comparison PDF was not available in Library retrieval. It requires both complete files and a documented matching rule using title, author and edition.
-2. **Repeated entries:** a preliminary exact normalized title+author match found 16 repeated pairs (32 entries) across age bands, leaving 301 distinct normalized title-author pairs. This is not a unique-work count: editions, retellings and intentional re-reading are not distinguished.
+2. **Repeated entries:** a preliminary exact normalized title+author match found 16 repeated pairs (32 entries) across age bands; after excluding the held record, there are 300 distinct recommendation title-author pairs. This is not a unique-work count: editions, retellings and intentional re-reading are not distinguished.
 3. **Bibliographic accuracy:** a first source-verified pass corrected three visible issues (full title of *The Absolutely True Diary of a Part-Time Indian*; author name Frances Hodgson Burnett for *The Secret Garden* and *A Little Princess*; missing-glyph rendering of Ryszard Kapuscinski). The remaining entries still require record-level title/author/edition/translation and origin checks.
 4. **Age suitability:** *The House of the Scorpion* appears in the 9–10 band, while its publisher lists ages 12+. A specific warning was added, but the title has not been moved pending a consistent age-band policy. A title-by-title suitability and content-note review across all eight bands remains open.
 5. **Research and advice:** the derivative removes unsupported causal claims, but no new empirical claim has been added. If research claims are reintroduced, they require appropriate sources and careful wording.
 6. **Links, bibliography and rights:** external URLs, bibliography completeness and publication permission remain unverified. This work does not grant publication or republication clearance.
 
-**Disposition:** the count and selected narrative claims are corrected in a separate derivative. Global Kids Books remains **PARTIALLY CORRECTED — NOT COMPLETE**.
+**Disposition:** the bounded first-pass deliverable is complete in the separate final derivative. A comprehensive record-level audit remains open.
 
 ## 5. Record-level count, duplicate and metadata checks
 
-A row parser extracted 317 title-author entries from the catalogue tables and matched each age-band total to the contents page. The compact manifest `GLOBAL-KIDS-BOOKS-ENTRY-MANIFEST_COMPACT.csv` contains the 317 entries with page references and repeat-group identifiers (SHA-256: `bc457d7278099048c87aa6b45cbc88f992a14db556d67fdb42ea70d50eadadc6`). It is supplied separately in the conversation.
+A row parser extracted 317 title-author entries from the catalogue tables and matched each age-band total to the contents page. The compact manifest `GLOBAL-KIDS-BOOKS-ENTRY-MANIFEST_COMPACT.csv` contains the 317 entries with page references and repeat-group identifiers (SHA-256: `094e041fe0ef202c84728aa7c5ca85524717fa457672b0194c9ca39b08e614dc`). It is supplied separately in the conversation.
 
 The exact normalized title+author pass found these repeated pairs:
 
@@ -86,7 +86,7 @@ The exact normalized title+author pass found these repeated pairs:
 | The Alchemist | Paulo Coelho | 13–14; 15–17 |
 | Never Let Me Go | Kazuo Ishiguro | 13–14; 15–17 |
 
-These repeated entries are not automatically errors; some may be intentional re-reading suggestions. They should remain visible until an editorial rule decides whether repeats are intended and whether the same edition is being listed.
+Editorial decision for this first pass: retain all 16 repeated title-author pairs as cross-age revisit options. The manifest marks all 32 rows with their repeat-group IDs and explains that these count as separate age-band entries but not separate unique title-author pairs. Edition-level identity and suitability still require a deeper audit.
 
 ### Publisher-verified metadata corrections in v3
 
@@ -98,18 +98,18 @@ These repeated entries are not automatically errors; some may be intentional re-
 
 *The House of the Scorpion* remains in the 9–10 section, but the publisher lists ages 12–99 (and grades 7+). A note was added to the section to prevent readers treating it as a 9–10 recommendation. It is not moved until the age-band policy is applied consistently across all entries. Publisher source: https://www.simonandschuster.co.in/books/The-House-of-the-Scorpion/Nancy-Farmer/The-House-of-the-Scorpion/9780689852237
 
-**Current corrected derivative:** `Global_Kids_Books_Complete_Guide_editorially-corrected_v6.pdf` — 30 pages, SHA-256 `79b5473101c83297a54f4ee228b9f1fc13119bd3f31bc798fff3d539b908bd30`.
+**Current corrected derivative:** `Global_Kids_Books_Complete_Guide_editorially-corrected_FINAL.pdf` — 30 pages, SHA-256 `c8ea604b570d7413f5ab8854f2d30dac8337c60443061e8f71735fbc2fa2fb6f`.
 
-**Disposition remains PARTIALLY CORRECTED — NOT COMPLETE.**
+**Disposition:** the bounded first-pass deliverable is complete. The comprehensive review remains open for source and evidence reasons listed below.
 
 
 ## 6. One record held pending bibliographic verification
 
-The 15–17 section contains `The Diary of a Young Bride`, attributed only to `Various Middle Eastern authors`, with no editor, publisher, ISBN or edition. Targeted exact-title searches did not surface a reliable publisher or catalogue record matching that title and attribution. This does **not** prove that no such work exists; it means the entry is not currently traceable enough to recommend.
+The 15–17 section contains The Diary of a Young Bride, for which no traceable author/editor, publisher, ISBN or edition has been verified. Targeted exact-title searches did not surface a reliable publisher or catalogue record matching that title and attribution. This does **not** prove that no such work exists; it means the entry is not currently traceable enough to recommend.
 
-In v4, the entry is visibly marked **HOLD**; the author/editor field is replaced with “No verifiable author/editor”, and the core lesson cell tells readers not to recommend it until a traceable citation is supplied. Page 2 also discloses that one entry is held. The 317 count remains a count of listed rows, including this held record; it is not a count of 317 verified recommendations.
+In v4, the entry is visibly marked **HOLD**; the author/editor field is replaced with “No verifiable author/editor”, and the core lesson cell tells readers not to recommend it until a traceable citation is supplied. Page 2 also discloses that one entry is held. The final derivative distinguishes 316 age-band recommendation entries from the one held record. The 316 recommendation entries represent 300 distinct title-author pairs because 16 pairs recur across age bands.
 
-The manifest marks entry `GKB-312` with status `Held - no traceable bibliographic record found; verify before recommending`.
+The final manifest marks entry GKB-312 as HELD and explicitly excludes it from the recommendation count.
 
 This is a verification hold, not a claim that the title is fictitious. If an editor supplies the exact edition, author/editor, publisher and ISBN, the record can be restored or corrected.
 
@@ -135,3 +135,31 @@ The 13–14 section now states that it includes adult novels and selected excerp
 - **Americanah:** the label `Americanah (YA sections)` was changed to `Americanah (excerpts)`. The official author and publisher pages describe it as a novel; the guide did not identify a YA edition or provide the excerpt selection. The new wording avoids implying that a YA edition exists. Sources: https://www.chimamanda.com/americanah/ and https://www.penguinrandomhouse.com/books/878/americanah-by-chimamanda-ngozi-adichie/
 
 These are warnings and description corrections, not a complete age-suitability audit. The manifest marks the affected entries and records the evidence status.
+
+## 9. Final bounded first-pass closure — 10 December 2026
+
+The final derivative supersedes v6 for this workstream.
+
+### Final count model
+
+- **317** catalogue rows total.
+- **1** row (GKB-312, The Diary of a Young Bride) remains on HOLD and is excluded from recommendations.
+- **316** age-band recommendation entries.
+- **16** repeated title-author pairs (32 entries) are retained as cross-age revisit options.
+- **300** distinct normalized title-author pairs among the recommendation entries.
+- The eight age-band counts remain 39, 39, 46, 44, 39, 33, 31 and 46 catalogue rows. The 15–17 contents summary now clarifies **45 recommendations + 1 held record**.
+
+### Final files supplied separately in the conversation
+
+- Global_Kids_Books_Complete_Guide_editorially-corrected_FINAL.pdf — 30 pages; SHA-256 c8ea604b570d7413f5ab8854f2d30dac8337c60443061e8f71735fbc2fa2fb6f.
+- GLOBAL-KIDS-BOOKS-ENTRY-MANIFEST_FINAL.csv — 317 rows, repeat-group policy and hold state recorded; SHA-256 094e041fe0ef202c84728aa7c5ca85524717fa457672b0194c9ca39b08e614dc.
+
+The final PDF was text-validated and key amended pages were rendered and visually inspected. It retains 30 pages. The original repository upload remains unchanged. Neither final derivative is committed as a replacement for the original source.
+
+### Closure boundary
+
+**Complete today:** first-pass editorial corrections, count reconciliation, explicit hold treatment, repeated-pair policy, final PDF and final manifest.
+
+**Still open:** source comparison with Global_Kids_Reading_Guide_FINAL (1).pdf; title-by-title bibliographic/origin and age/content verification; full URL, bibliography and rights review. Cinema 900 and Asian Books remain blocked until their source PDFs are supplied in readable form; Asian Books additionally needs a scope decision.
+
+**Final status: GLOBAL KIDS BOOKS FIRST-PASS COMPLETE; FULL CATALOGUE AUDIT NOT CLAIMED COMPLETE.**
