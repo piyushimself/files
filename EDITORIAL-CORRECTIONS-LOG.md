@@ -168,3 +168,20 @@ Manifest entry `GKB-312` is marked held. The record may be restored or corrected
 The 317-row manifest now carries review-status notes for six entries: the held bibliographic record and five age/excerpt flags. This does not complete the age-suitability review.
 
 **Current derivative:** `Global_Kids_Books_Complete_Guide_editorially-corrected_v6.pdf` (30 pages; SHA-256 `79b5473101c83297a54f4ee228b9f1fc13119bd3f31bc798fff3d539b908bd30`). Manifest SHA-256: `bc457d7278099048c87aa6b45cbc88f992a14db556d67fdb42ea70d50eadadc6`.
+
+## Final checkpoint — 10 December 2026
+
+### Global Kids Books first-pass deliverable closed
+
+- Final derivative: Global_Kids_Books_Complete_Guide_editorially-corrected_FINAL.pdf (30 pages; SHA-256 c8ea604b570d7413f5ab8854f2d30dac8337c60443061e8f71735fbc2fa2fb6f).
+- Final manifest: GLOBAL-KIDS-BOOKS-ENTRY-MANIFEST_FINAL.csv (317 rows; SHA-256 094e041fe0ef202c84728aa7c5ca85524717fa457672b0194c9ca39b08e614dc).
+- Reconciled count: 317 catalogue rows = 316 age-band recommendation entries + 1 held bibliographic record.
+- 16 repeated title-author pairs (32 entries) are retained as cross-age revisit options. The manifest marks the repeats; 300 distinct normalized title-author pairs remain among recommendations.
+- The 15–17 contents line now states 45 recommendations + 1 held record. The PDF cover and editorial note distinguish age-band entries, distinct title-author pairs and the held item.
+- The PDF has 30 pages; amended pages were text-checked and visually inspected. Original uploads remain unchanged.
+
+### Remaining project blockers
+
+The Global Kids Books first pass is closed, not the full bibliographic/age suitability/rights audit. Comparison against the second guide and full record-level metadata checks remain open. Cinema 900 and Asian Books cannot be responsibly corrected until their source PDFs are available in readable form; Asian Books also needs an agreed scope rule.
+
+**Workstream status: bounded first-pass complete; comprehensive review open.**
